@@ -1,0 +1,14 @@
+# Compiler files
+cache/
+out/
+zkout/
+
+# Ignores development broadcast logs
+broadcast/
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+.encryptedKey.json
